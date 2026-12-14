@@ -1,6 +1,6 @@
 # Free Models Leaderboard
 
-Generated 2026-12-13T17:11:24.331085+00:00 from Artificial Analysis. 5 models, ranked by Intelligence Index. Blended price = 0:3:1 input:cache:output mix.
+Generated 2026-12-14T18:46:21.808088+00:00 from Artificial Analysis. 5 models, ranked by Intelligence Index. Blended price = 0:3:1 input:cache:output mix.
 
 | # | Model | Creator | Intelligence | In $/1M | Out $/1M | Tokens/s | Context | OpenRouter ID |
 |---|-------|---------|--------------|---------|----------|----------|---------|---------------|
